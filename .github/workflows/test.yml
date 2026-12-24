@@ -10,7 +10,6 @@ jobs:
     steps:
       - name: checkout repositroy
         uses: actions/checkout@v7
-
-        -name: sample linux command
+      - name: sample linux command
         run: echo "hellow this is sample work flow file"
     
