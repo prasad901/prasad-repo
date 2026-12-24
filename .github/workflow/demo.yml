@@ -5,7 +5,7 @@ on:
       - master
 jobs:
   sample-job123
-    runs-on: ubuntu-latest
+    runs-on: ubuntu_latert
     steps:
       - name: checkout repositroy
         uses: actions/checkout@v2
