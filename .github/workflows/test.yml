@@ -14,3 +14,5 @@ jobs:
         run: echo "hellow this is sample work flow file"
       - name: add linux command
         run: echo "this is new line"
+      - name: adding new lines
+        run: echo "working or not"
