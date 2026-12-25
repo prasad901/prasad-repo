@@ -1,0 +1,26 @@
+name: installing 
+on:
+  push:
+    branches:
+      - master
+      
+  pull_requst:
+    branches:
+      - master
+  workfolw_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout code
+        uses: actions/checkout@v7
+      - name: set up JDK 21
+        uses: actions/setup-java@v6
+        with:
+          java-version: '21'
+          distribution: temurin
+      - name: build with maven (skip tests)
+        uses: mvn ckean install -diskiptests
+          
+  
+    
